@@ -18,4 +18,4 @@ All notable changes to this project are documented here. The format follows
 - `spiking-neuron-sim` CLI with `simulate`, `stdp-demo` and `plot` subcommands and `.npz` result files.
 - Test suite, ruff configuration and GitHub Actions CI for Python 3.10, 3.11 and 3.12.
 
-[0.1.0]: https://github.com/Luka-T1/spiking-neuron-sim/releases/tag/v0.1.0
+[0.1.0]: https://github.com/Luka-T1/Spiking/releases/tag/v0.1.0

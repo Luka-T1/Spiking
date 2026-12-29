@@ -1,8 +1,8 @@
-# spiking-neuron-sim
+# Spiking
 
 Spiking neuron models, a small excitatory/inhibitory network and STDP learning in plain NumPy, with Matplotlib plots and a three-command CLI.
 
-[![CI](https://github.com/Luka-T1/spiking-neuron-sim/actions/workflows/ci.yml/badge.svg)](https://github.com/Luka-T1/spiking-neuron-sim/actions/workflows/ci.yml)
+[![CI](https://github.com/Luka-T1/Spiking/actions/workflows/ci.yml/badge.svg)](https://github.com/Luka-T1/Spiking/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 
