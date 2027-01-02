@@ -8,7 +8,7 @@ Spiking neuron models, a small excitatory/inhibitory network and STDP learning i
 
 ![Izhikevich firing regimes, an E/I network raster and an STDP weight-change plot](docs/assets/demo.png)
 
-## Why this is interesting
+## Background
 
 Biological neurons communicate with discrete spikes, and *when* a spike arrives matters as much as how many arrive. This project is a compact, readable playground for that idea, small enough to read in one sitting and complete enough to reproduce textbook phenomena:
 
@@ -74,12 +74,7 @@ The pattern neuron starts out firing on nearly every window, noise or pattern, a
 - W. Gerstner, W. Kistler, *Spiking Neuron Models*, Cambridge University Press, 2002.
 - L. Lapicque, "Recherches quantitatives sur l'excitation electrique des nerfs traitee comme une polarisation", *J. Physiol. Pathol. Gen.* 9, 620-635, 1907 (the integrate-and-fire model).
 
-## Roadmap / Releases
-
-- **v0.1.0 (current):** LIF and Izhikevich neurons with seven presets, 800 + 200 E/I network, pair-based STDP, repeating-pattern demo, raster/membrane/weight-change plots, `simulate`, `stdp-demo` and `plot` CLI.
-- **v0.2.0:** `spiking-neuron-sim fi-curve` subcommand that sweeps the input current and plots the f-I curves of LIF and of each Izhikevich preset side by side, with the analytical LIF curve overlaid and a test for the rheobase of every preset.
-- **v0.3.0:** Triplet STDP (Pfister & Gerstner, 2006) as a second rule behind `stdp-demo --rule {pair,triplet}`, with a test that the triplet rule's weight change depends on the postsynaptic firing rate while the pair rule's does not.
-- **v0.4.0:** Plastic excitatory-to-excitatory synapses inside `SpikingNetwork` (STDP plus weight normalisation) behind `simulate --model network --stdp`, with a plot of the weight distribution before and after one minute of simulated activity.
+Planned work is tracked in the [issues](https://github.com/Luka-T1/Spiking/issues).
 
 ## License
 
